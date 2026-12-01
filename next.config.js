@@ -7,10 +7,10 @@ const nextConfig = {
   // Image optimization for faster loading
   images: {
     unoptimized: true, // For static export compatibility
-    domains: [
-      'images.unsplash.com',
-      'cdn.getyourguide.com',
-      'media.getyourguide.com'
+    remotePatterns: [
+      { protocol: 'https', hostname: 'images.unsplash.com' },
+      { protocol: 'https', hostname: 'cdn.getyourguide.com' },
+      { protocol: 'https', hostname: 'media.getyourguide.com' },
     ],
   },
   
