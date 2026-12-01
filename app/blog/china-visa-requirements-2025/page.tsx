@@ -211,6 +211,28 @@ export default function ChinaVisa2025Page() {
       </section>
       <InlineBookCTA partner="gyg" heading="Visa sorted? Book the fun part" sub="Top-rated tours · Free cancellation" cta="Browse China tours" />
 
+      {/* Transit checker strip — many readers only need the 240h permit */}
+      <section className="px-4 mt-10">
+        <div className="container mx-auto max-w-4xl">
+          <Link
+            href="/tools/visa-free-transit-checker"
+            className="block bg-gradient-to-r from-jade-700 to-jade-600 rounded-2xl px-6 py-5 sm:px-8 text-white hover:from-jade-600 hover:to-jade-500 transition-colors no-underline"
+          >
+            <div className="flex flex-col sm:flex-row items-center gap-4 justify-between">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-widest text-jade-200 mb-1">Maybe you don&apos;t need a visa at all</p>
+                <p className="font-serif text-lg sm:text-xl font-semibold leading-snug">
+                  Transiting through China? The 240-hour permit covers 54 countries — check your itinerary free in 60 seconds.
+                </p>
+              </div>
+              <span className="shrink-0 inline-flex items-center gap-2 bg-white text-jade-700 font-bold px-5 py-2.5 rounded-lg text-sm">
+                Check eligibility <ArrowRight className="w-4 h-4" />
+              </span>
+            </div>
+          </Link>
+        </div>
+      </section>
+
       
 
       {/* Quick Facts */}
