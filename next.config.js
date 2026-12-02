@@ -54,6 +54,7 @@ const nextConfig = {
         permanent: true,
       },
       // Legacy/wrong attraction slugs → canonical pages
+      { source: '/blog/china-travel-insurance-guide-2025', destination: '/blog/china-travel-insurance-guide-2026', permanent: true },
       { source: '/attractions/great-wall/', destination: '/attractions/great-wall-china/', permanent: true },
       { source: '/attractions/li-river/', destination: '/attractions/li-river-cruise/', permanent: true },
       { source: '/attractions/zhangjiajie/', destination: '/attractions/zhangjiajie-national-park/', permanent: true },

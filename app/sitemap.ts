@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'cultural-guide',
     'food-dining',
     'cheap-flights-china-2025',
-    'china-travel-insurance-guide-2025',
+    'china-travel-insurance-guide-2026',
     'china-visa-requirements-2025',
     'china-payment-apps-guide-2026',
     'china-esim-vpn-guide-2026',

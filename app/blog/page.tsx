@@ -58,7 +58,7 @@ const featuredArticles = [
     date: '2025-01-22',
     readTime: '15 min read',
     category: 'Essential Guides',
-    slug: '/blog/china-travel-insurance-guide-2025',
+    slug: '/blog/china-travel-insurance-guide-2026',
     tags: ['Insurance', 'AXA', 'Medical Coverage', 'Protection'],
     featured: true,
     views: '',

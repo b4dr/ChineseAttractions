@@ -50,7 +50,7 @@ export const PAGE_IMG: Record<string, string> = {
   "china-payment-apps-guide-2026": "neon",
   "china-safety-tips-2026": "safety",
   "china-travel-cost-2026": "bund",
-  "china-travel-insurance-guide-2025": "insurance",
+  "china-travel-insurance-guide-2026": "insurance",
   "china-visa-requirements-2025": "flatlay",
   "chinese-new-year-2025-travel-guide": "cny",
   "cities": "bund",

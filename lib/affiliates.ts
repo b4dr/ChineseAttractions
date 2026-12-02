@@ -80,6 +80,22 @@ export const AFFILIATE_LINKS = {
     ],
   },
 
+  // VisitorsCoverage (MaxBounty #29109) - travel medical insurance marketplace
+  visitorsCoverage: {
+    name: 'VisitorsCoverage',
+    affiliateUrl: 'https://afflat3e3.com/trk/lnk/0080372A-FAAC-44D9-83A2-88C8188A88D8/?o=29109&a=782595',
+    category: 'insurance',
+    description: 'Compare travel medical insurance from top insurers',
+    cta: 'Compare Plans',
+    icon: '🏥',
+    features: [
+      'Compare plans from IMG, GeoBlue, Cigna & Travelex',
+      'Medical coverage incl. acute onset pre-existing conditions',
+      'Licensed US broker, 20+ years in business',
+      'Instant quotes & documents',
+    ],
+  },
+
   // Saily eSIM (Impact #25536) - 10% per purchase
   saily: {
     name: 'Saily eSIM',

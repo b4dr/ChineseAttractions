@@ -613,7 +613,7 @@ export default function CheapFlightsChinaGuide() {
               Continue Planning Your China Trip
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
-              <Link href="/blog/china-travel-insurance-guide-2025" className="group bg-gray-50 rounded-xl p-6 hover:shadow-lg transition-all">
+              <Link href="/blog/china-travel-insurance-guide-2026" className="group bg-gray-50 rounded-xl p-6 hover:shadow-lg transition-all">
                 <div className="text-3xl mb-4">🛡️</div>
                 <h3 className="font-bold text-gray-900 group-hover:text-jade-600 transition-colors">Travel Insurance Guide 2026</h3>
                 <p className="text-gray-600 text-sm mt-2">Protect your trip from €2/day</p>

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: 'Essential protection for your China adventure - from €2/day',
   },
   alternates: {
-    canonical: 'https://chineseattractions.com/blog/china-travel-insurance-guide-2025',
+    canonical: 'https://chineseattractions.com/blog/china-travel-insurance-guide-2026',
   },
 };
 
@@ -451,6 +451,72 @@ export default function ChinaTravelInsuranceGuide() {
                     </div>
                     <p className="text-jade-200 text-sm mt-2">Rated 4.8/5 by travelers</p>
                   </div>
+                </div>
+              </div>
+            </div>
+
+            {/* VisitorsCoverage — marketplace alternative */}
+            <div className="bg-white rounded-2xl shadow-xl overflow-hidden mt-8">
+              <div className="grid md:grid-cols-2">
+                <div className="p-8 md:p-10">
+                  <div className="flex items-center space-x-2 mb-4">
+                    <Globe className="w-7 h-7 text-jade-600" />
+                    <span className="bg-jade-100 text-jade-700 px-3 py-1 rounded-full text-sm font-bold">
+                      COMPARE MORE QUOTES
+                    </span>
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                    VisitorsCoverage
+                  </h3>
+
+                  <p className="text-gray-600 mb-6">
+                    Prefer to compare before you buy? VisitorsCoverage is a licensed US insurance
+                    marketplace where you can compare travel medical plans from IMG, GeoBlue,
+                    Cigna and Travelex — including plans covering acute onset of pre-existing
+                    conditions.
+                  </p>
+
+                  <ul className="space-y-3 mb-8">
+                    {AFFILIATE_LINKS.visitorsCoverage.features.map((feature, index) => (
+                      <li key={index} className="flex items-center text-gray-700">
+                        <CheckCircle className="w-5 h-5 mr-3 text-green-500 flex-shrink-0" />
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href={AFFILIATE_LINKS.visitorsCoverage.affiliateUrl}
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    className="inline-flex items-center bg-white border-2 border-jade-600 text-jade-600 hover:bg-jade-600 hover:text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 w-full justify-center"
+                  >
+                    <Building2 className="w-5 h-5 mr-2" />
+                    Compare Insurance Plans
+                    <ExternalLink className="w-5 h-5 ml-2" />
+                  </a>
+                </div>
+
+                <div className="bg-jade-100 p-8 md:p-10 flex flex-col justify-center">
+                  <div className="space-y-4">
+                    <div className="bg-white rounded-lg p-4 shadow-sm">
+                      <div className="text-2xl font-bold text-jade-700">4.7/5</div>
+                      <div className="text-gray-600 text-sm">Trustpilot — 7,000+ reviews</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-sm">
+                      <div className="text-2xl font-bold text-jade-700">A+</div>
+                      <div className="text-gray-600 text-sm">BBB Accredited Rating</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-sm">
+                      <div className="text-2xl font-bold text-jade-700">20+ yrs</div>
+                      <div className="text-gray-600 text-sm">Licensed US Insurance Broker</div>
+                    </div>
+                  </div>
+                  <p className="text-gray-500 text-xs mt-6">
+                    Good fit for: travelers who want to compare multiple insurers, visitors to the
+                    US, and anyone needing pre-existing condition coverage options.
+                  </p>
                 </div>
               </div>
             </div>

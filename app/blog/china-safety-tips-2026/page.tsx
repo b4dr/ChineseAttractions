@@ -280,7 +280,7 @@ export default function ChinaSafetyTips() {
                 <h3 className="font-bold mb-2"><Link href="/attractions/great-wall-china" className="text-primary-600 font-semibold hover:underline">Great Wall</Link> Tours</h3>
                 <p className="text-sm text-jade-200">Verified operators</p>
               </Link>
-              <Link href="/blog/china-travel-insurance-guide-2025" className="bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-colors">
+              <Link href="/blog/china-travel-insurance-guide-2026" className="bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-colors">
                 <Shield className="w-8 h-8 mx-auto mb-3 text-jade-200" />
                 <h3 className="font-bold mb-2">Insurance Guide</h3>
                 <p className="text-sm text-jade-200">Coverage essentials</p>
