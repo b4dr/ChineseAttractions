@@ -1,5 +1,5 @@
 # Use Node.js 18 image - try alternative if Docker Hub is unreachable
-FROM node:18-slim AS base
+FROM node:20-slim AS base
 
 # Install necessary packages for Alpine compatibility
 RUN apt-get update && apt-get install -y --no-install-recommends \
