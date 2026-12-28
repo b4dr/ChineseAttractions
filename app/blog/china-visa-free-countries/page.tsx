@@ -289,6 +289,13 @@ export default function ChinaVisaFreePage() {
           keywords: ['china visa free countries', 'china visa free 2027', '240 hour transit china']
         }}
       />
+
+      <section className="container mx-auto px-4 py-10">
+        <h2 className="text-2xl font-bold mb-6 text-gray-900">Go deeper</h2>
+        <div className="grid md:grid-cols-3 gap-4">
+          <a href="/blog/china-240-hour-transit-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">240-hour transit: 10 days without a visa</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
+        </div>
+      </section>
     </div>
   )
 }

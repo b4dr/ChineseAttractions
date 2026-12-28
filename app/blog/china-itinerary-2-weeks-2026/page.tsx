@@ -310,6 +310,15 @@ export default function ChinaItinerary2Weeks() {
  </a>
  </div>
  </section>
+
+      <section className="container mx-auto px-4 py-10">
+        <h2 className="text-2xl font-bold mb-6 text-gray-900">Go deeper</h2>
+        <div className="grid md:grid-cols-3 gap-4">
+          <a href="/blog/beijing-travel-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">Beijing: the honest 3-4 day guide</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
+          <a href="/blog/xian-travel-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">Xi’an beyond the warriors: 2-day guide</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
+          <a href="/blog/shanghai-travel-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">Shanghai in 2-3 days: the honest guide</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
+        </div>
+      </section>
     </div>
   )
 }
