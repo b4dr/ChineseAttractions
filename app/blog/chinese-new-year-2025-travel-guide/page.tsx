@@ -8,12 +8,12 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations | Chinese Attractions',
-  description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours. Book your Spring Festival adventure now!',
+  description: 'Chinese New Year 2027 in China: Saturday February 6, Year of the Fire Goat. Best destinations, temple fairs, travel survival tips and tours — the complete Spring Festival guide.',
   keywords: [
-    'Chinese New Year 2025',
+    'Chinese New Year 2027',
     'Spring Festival China',
     'Chinese New Year celebrations',
-    'China travel February 2025',
+    'China travel February 2027',
     'Temple fairs Beijing',
     'Chinese New Year tours',
     'Spring Festival travel',
@@ -21,11 +21,11 @@ export const metadata: Metadata = {
     'Beijing Chinese New Year',
     'Shanghai Spring Festival',
     'Chinese New Year traditions',
-    'China holiday travel 2025'
+    'Chinese New Year dates 2027'
   ],
   openGraph: {
     title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations',
-    description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours.',
+    description: 'Chinese New Year 2027 in China: Saturday February 6, Year of the Fire Goat. The complete Spring Festival guide.',
     images: ['/chinese-new-year-2025-og.jpg'],
     url: '/blog/chinese-new-year-2025-travel-guide',
     type: 'article'
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations',
-    description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours.',
+    description: 'Chinese New Year 2027 in China: Saturday February 6, Year of the Fire Goat. The complete Spring Festival guide.',
     images: ['/chinese-new-year-2025-og.jpg']
   },
   alternates: {
@@ -138,14 +138,14 @@ export default function ChineseNewYear2025Page() {
           <div className="max-w-4xl mx-auto text-center">
             <div className="flex items-center justify-center mb-6">
               <Sparkles className="w-8 h-8 mr-3 text-yellow-300" />
-              <span className="text-yellow-300 font-semibold text-lg">Spring Festival 2026</span>
+              <span className="text-yellow-300 font-semibold text-lg">Spring Festival 2027 — Year of the Fire Goat</span>
             </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Chinese New Year 2026
+              Chinese New Year 2027
               <span className="block text-yellow-300">Travel Guide</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-jade-200">
-              Experience the magic of Spring Festival in China • February 10-17, 2026
+              Experience the magic of Spring Festival in China • February 6-20, 2027
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="#destinations" className="btn-primary bg-white text-jade-700 hover:bg-red-50">
@@ -169,10 +169,10 @@ export default function ChineseNewYear2025Page() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                Welcome the Year of the Snake 🐍
+                Welcome the Year of the Fire Goat 🐐
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed">
-                Chinese New Year 2026 falls on <strong>February 10th</strong>, marking the beginning of the Year of the Snake. 
+                Chinese New Year 2027 falls on <strong>Saturday, February 6th</strong>, marking the beginning of the Year of the Fire Goat. 
                 This is the most important holiday in Chinese culture, offering travelers a unique opportunity to witness 
                 centuries-old traditions, spectacular celebrations, and authentic cultural experiences that happen nowhere else in the world.
               </p>
@@ -181,22 +181,23 @@ export default function ChineseNewYear2025Page() {
             <div className="grid md:grid-cols-2 gap-8 mb-12">
               <div className="bg-paper-100 p-8 rounded-2xl">
                 <Calendar className="w-12 h-12 text-jade-600 mb-4" />
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Key Dates 2026</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Key Dates 2027</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li><strong>February 10:</strong> Chinese New Year's Day</li>
-                  <li><strong>February 10-17:</strong> Spring Festival Holiday</li>
-                  <li><strong>February 24:</strong> Lantern Festival</li>
-                  <li><strong>February 8-9:</strong> New Year's Eve celebrations</li>
+                  <li><strong>February 5:</strong> New Year's Eve — reunion dinners</li>
+                  <li><strong>February 6:</strong> Chinese New Year's Day (Saturday)</li>
+                  <li><strong>Feb 5-13 (expected):</strong> public holiday window</li>
+                  <li><strong>February 20:</strong> Lantern Festival closes the season</li>
                 </ul>
               </div>
               
               <div className="bg-paper-100 p-8 rounded-2xl">
                 <Star className="w-12 h-12 text-yellow-600 mb-4" />
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Year of the Snake</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Year of the Fire Goat</h3>
                 <p className="text-gray-700">
-                  2025 is the Year of the Wood Snake, symbolizing wisdom, transformation, and renewal. 
-                  People born in Snake years are considered intelligent, graceful, and intuitive. 
-                  This year promises growth, healing, and positive changes.
+                  2027 is the Year of the Fire Goat — also called Sheep or Ram — symbolizing kindness, peace
+                  and inner strength. Fire years add warmth and momentum to the Goat's calm nature.
+                  Fun timing detail: the new moon arrives minutes before midnight in Beijing on February 6 —
+                  a few minutes later and the whole festival would have shifted a day.
                 </p>
               </div>
             </div>
@@ -210,7 +211,7 @@ export default function ChineseNewYear2025Page() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                Best Destinations for Chinese New Year 2026
+                Best Destinations for Chinese New Year 2027
               </h2>
               <p className="text-xl text-gray-600">
                 Discover where to experience the most authentic and spectacular Spring Festival celebrations
@@ -400,15 +401,15 @@ export default function ChineseNewYear2025Page() {
         type="article"
         data={{
           title: "Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations",
-          description: "Experience Chinese New Year 2025 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours. Book your Spring Festival adventure now!",
+          description: "Chinese New Year 2027 in China: February 6, Year of the Fire Goat. Destinations, temple fairs, traditions and travel tips for the Spring Festival.",
           image: "/chinese-new-year-2025-og.jpg",
           author: "China Travel Expert Team",
           authorTitle: "Cultural Travel Specialists",
           datePublished: "2025-01-20",
-          dateModified: "2025-01-20",
+          dateModified: "2026-12-28",
           url: "/blog/chinese-new-year-2025-travel-guide",
           category: "Travel Guide",
-          keywords: ["Chinese New Year 2025", "Spring Festival China", "Chinese New Year celebrations", "China travel February 2025", "Temple fairs Beijing", "Chinese New Year tours"],
+          keywords: ["Chinese New Year 2027", "Spring Festival China", "Year of the Goat 2027", "China travel February 2027", "Temple fairs Beijing", "Chinese New Year tours"],
           wordCount: 3500,
           readTime: "PT18M"
         }}
@@ -420,7 +421,7 @@ export default function ChineseNewYear2025Page() {
           breadcrumbs: [
             { name: "Home", url: "/" },
             { name: "Blog", url: "/blog" },
-            { name: "Chinese New Year 2025 Travel Guide", url: "/blog/chinese-new-year-2025-travel-guide" }
+            { name: "Chinese New Year 2027 Travel Guide", url: "/blog/chinese-new-year-2025-travel-guide" }
           ]
         }}
       />
