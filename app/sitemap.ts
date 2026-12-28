@@ -97,7 +97,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'china-high-speed-rail-guide-2026',
     'china-itinerary-2-weeks-2026',
     'china-travel-cost-2026',
-    'china-safety-tips-2026'
+    'china-safety-tips-2026',
+    'terracotta-army-visitor-guide',
+    'zhangjiajie-travel-guide',
+    'chengdu-panda-guide',
+    'great-wall-which-section',
+    'beijing-travel-guide',
+    'shanghai-travel-guide',
+    'xian-travel-guide',
+    'harbin-ice-festival-guide',
+    'ancient-chinese-attractions',
+    'china-240-hour-transit-guide',
   ].map(guide => ({
     url: `${baseUrl}/blog/${guide}`,
     lastModified: currentDate,
