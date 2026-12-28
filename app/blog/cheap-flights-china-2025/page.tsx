@@ -7,18 +7,18 @@ import { AFFILIATE_LINKS } from '@/lib/affiliates';
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Cheap Flights to China 2026: Best Deals & Booking Tips | Chinese Attractions',
+  title: 'Cheap Flights to China 2027: Best Deals & Booking Tips | Chinese Attractions',
   description: 'Find the cheapest flights to China in 2026! Compare airlines, discover the best booking times, and get exclusive deals on Trip.com. Flights from €399 round trip.',
   keywords: 'cheap flights china 2025, flights to beijing, flights to shanghai, trip.com china, best time book china flights, china airline deals, budget travel china',
   openGraph: {
-    title: 'Cheap Flights to China 2026: Ultimate Booking Guide',
+    title: 'Cheap Flights to China 2027: Ultimate Booking Guide',
     description: 'Find flights to China from €399! Best airlines, booking tips, and exclusive deals.',
     type: 'article',
     images: ['/images/blog/cheap-flights-china-2025.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Cheap Flights to China 2026',
+    title: 'Cheap Flights to China 2027',
     description: 'Flights from €399 - Best deals and booking secrets',
   },
   alternates: {
@@ -632,6 +632,20 @@ export default function CheapFlightsChinaGuide() {
           </div>
         </div>
       </section>
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-travel-cost-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China travel cost breakdown</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/china-itinerary-2-weeks-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Two weeks in China: the itinerary</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   );
 }

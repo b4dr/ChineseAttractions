@@ -522,6 +522,20 @@ export default function CulturalGuidePage() {
           </div>
         </div>
       </section>
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/food-dining" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Food and dining in China</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/travel-tips" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Essential China travel tips</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   );
 }

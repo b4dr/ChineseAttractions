@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China eSIM & VPN Guide 2026: Internet Access for Tourists | Chinese Attractions',
+  title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists | Chinese Attractions',
   description: 'How to get internet in China in 2026: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.',
   keywords: [
     'China eSIM',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'does Instagram work in China'
   ],
   openGraph: {
-    title: 'China eSIM & VPN Guide 2026: Internet Access for Tourists',
+    title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists',
     description: 'Best eSIMs with built-in VPN, which VPNs still work, and exactly what to set up before flying to China.',
     images: ['/china-esim-vpn-og.jpg'],
     url: '/blog/china-esim-vpn-guide-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China eSIM & VPN Guide 2026: Internet Access for Tourists',
+    title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists',
     description: 'Best eSIMs with built-in VPN and what to set up before flying to China.',
     images: ['/china-esim-vpn-og.jpg']
   },
@@ -283,7 +283,7 @@ export default function ChinaEsimVpnGuide() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "China eSIM & VPN Guide 2026: Internet Access for Tourists",
+          title: "China eSIM & VPN Guide 2027: Internet Access for Tourists",
           description: "How to get internet in China in 2026: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.",
           image: "/china-esim-vpn-og.jpg",
           author: "China Travel Team",
@@ -307,6 +307,16 @@ export default function ChinaEsimVpnGuide() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-safety-tips-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China safety tips for travelers</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China High-Speed Rail Guide 2026: Booking, Stations & Tips | Chinese Attractions',
+  title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips | Chinese Attractions',
   description: 'How to ride China\'s high-speed trains in 2026: book tickets as a foreigner on Trip.com or 12306, navigate stations, choose seat classes, and avoid common mistakes.',
   keywords: [
     'China high speed rail',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'China high speed train 2026'
   ],
   openGraph: {
-    title: 'China High-Speed Rail Guide 2026: Booking, Stations & Tips',
+    title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips',
     description: 'Book China bullet train tickets as a foreigner — the complete guide to classes, stations, and boarding.',
     images: ['/china-rail-og.jpg'],
     url: '/blog/china-high-speed-rail-guide-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China High-Speed Rail Guide 2026: Booking, Stations & Tips',
+    title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips',
     description: 'Book China bullet train tickets as a foreigner — complete guide.',
     images: ['/china-rail-og.jpg']
   },
@@ -322,7 +322,7 @@ export default function ChinaHighSpeedRailGuide() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "China High-Speed Rail Guide 2026: Booking, Stations & Tips",
+          title: "China High-Speed Rail Guide 2027: Booking, Stations & Tips",
           description: "How to ride China's high-speed trains in 2026: book tickets as a foreigner on Trip.com or 12306, navigate stations, choose seat classes, and avoid common mistakes.",
           image: "/china-rail-og.jpg",
           author: "China Travel Team",
@@ -346,6 +346,20 @@ export default function ChinaHighSpeedRailGuide() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/cheap-flights-china-2025" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Cheap flights to China: the booking playbook</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/china-travel-cost-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China travel cost breakdown</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

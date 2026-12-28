@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Chinese New Year 2026 Travel Guide - Best Destinations & Celebrations | Chinese Attractions',
+  title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations | Chinese Attractions',
   description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours. Book your Spring Festival adventure now!',
   keywords: [
     'Chinese New Year 2025',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     'China holiday travel 2025'
   ],
   openGraph: {
-    title: 'Chinese New Year 2026 Travel Guide - Best Destinations & Celebrations',
+    title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations',
     description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours.',
     images: ['/chinese-new-year-2025-og.jpg'],
     url: '/blog/chinese-new-year-2025-travel-guide',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Chinese New Year 2026 Travel Guide - Best Destinations & Celebrations',
+    title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations',
     description: 'Experience Chinese New Year 2026 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours.',
     images: ['/chinese-new-year-2025-og.jpg']
   },
@@ -399,7 +399,7 @@ export default function ChineseNewYear2025Page() {
       <SchemaMarkup 
         type="article"
         data={{
-          title: "Chinese New Year 2025 Travel Guide - Best Destinations & Celebrations",
+          title: "Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations",
           description: "Experience Chinese New Year 2025 in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours. Book your Spring Festival adventure now!",
           image: "/chinese-new-year-2025-og.jpg",
           author: "China Travel Expert Team",

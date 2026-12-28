@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Travel Cost 2026: Real Budget Breakdown Per Day | Chinese Attractions',
+  title: 'China Travel Cost 2027: Real Budget Breakdown Per Day | Chinese Attractions',
   description: 'How much does a China trip cost in 2026? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.',
   keywords: [
     'China travel cost',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'China trip cost 2026'
   ],
   openGraph: {
-    title: 'China Travel Cost 2026: Real Budget Breakdown Per Day',
+    title: 'China Travel Cost 2027: Real Budget Breakdown Per Day',
     description: 'Real daily budgets for China travel — backpacker to comfort, with actual prices for hotels, food, trains, and attractions.',
     images: ['/china-cost-og.jpg'],
     url: '/blog/china-travel-cost-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China Travel Cost 2026: Real Budget Breakdown',
+    title: 'China Travel Cost 2027: Real Budget Breakdown',
     description: 'Real daily budgets for China travel — backpacker to comfort.',
     images: ['/china-cost-og.jpg']
   },
@@ -280,7 +280,7 @@ export default function ChinaTravelCost() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "China Travel Cost 2026: Real Budget Breakdown Per Day",
+          title: "China Travel Cost 2027: Real Budget Breakdown Per Day",
           description: "How much does a China trip cost in 2026? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.",
           image: "/china-cost-og.jpg",
           author: "China Travel Team",
@@ -304,6 +304,16 @@ export default function ChinaTravelCost() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/cheap-flights-china-2025" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Cheap flights to China: the booking playbook</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

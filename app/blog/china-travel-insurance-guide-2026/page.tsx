@@ -7,18 +7,18 @@ import { AFFILIATE_LINKS } from '@/lib/affiliates';
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Travel Insurance Guide 2026: Best Coverage for Your Trip | Chinese Attractions',
+  title: 'China Travel Insurance Guide 2027: Best Coverage for Your Trip | Chinese Attractions',
   description: 'Complete guide to travel insurance for China in 2026. Compare the best policies, understand coverage requirements, medical costs, and get protected with AXA travel insurance from €2/day.',
   keywords: 'china travel insurance 2025, best travel insurance china, axa travel insurance, medical insurance china, trip cancellation insurance, china visa insurance requirements, travel protection china',
   openGraph: {
-    title: 'China Travel Insurance Guide 2026: Essential Protection for Your Trip',
+    title: 'China Travel Insurance Guide 2027: Essential Protection for Your Trip',
     description: 'Don\'t travel to China without proper insurance! Complete guide to coverage, costs, and the best policies for 2025.',
     type: 'article',
     images: ['/images/blog/china-travel-insurance-2025.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China Travel Insurance Guide 2026',
+    title: 'China Travel Insurance Guide 2027',
     description: 'Essential protection for your China adventure - from €2/day',
   },
   alternates: {
@@ -612,6 +612,16 @@ export default function ChinaTravelInsuranceGuide() {
           </div>
         </div>
       </section>
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-safety-tips-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China safety tips for travelers</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   );
 }

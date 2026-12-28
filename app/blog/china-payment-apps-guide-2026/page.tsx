@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Payment Apps Guide 2026: Alipay & WeChat Pay for Tourists | Chinese Attractions',
+  title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists | Chinese Attractions',
   description: 'How to pay in China as a tourist in 2026: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.',
   keywords: [
     'China payment apps',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'China payment guide 2026'
   ],
   openGraph: {
-    title: 'China Payment Apps Guide 2026: Alipay & WeChat Pay for Tourists',
+    title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists',
     description: 'Set up Alipay and WeChat Pay with your foreign card before you land. The complete tourist payment guide for China.',
     images: ['/china-payment-apps-og.jpg'],
     url: '/blog/china-payment-apps-guide-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China Payment Apps Guide 2026: Alipay & WeChat Pay for Tourists',
+    title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists',
     description: 'Set up Alipay and WeChat Pay with your foreign card before you land.',
     images: ['/china-payment-apps-og.jpg']
   },
@@ -350,7 +350,7 @@ export default function ChinaPaymentAppsGuide() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "China Payment Apps Guide 2026: Alipay & WeChat Pay for Tourists",
+          title: "China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists",
           description: "How to pay in China as a tourist in 2026: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.",
           image: "/china-payment-apps-og.jpg",
           author: "China Travel Team",
@@ -374,6 +374,16 @@ export default function ChinaPaymentAppsGuide() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-travel-cost-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China travel cost breakdown</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

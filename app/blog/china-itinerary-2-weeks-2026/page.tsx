@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Perfect 2-Week China Itinerary 2026: Beijing, Xi\'an, Shanghai & More | Chinese Attractions',
+  title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More | Chinese Attractions',
   description: 'The ultimate 14-day China itinerary for 2026: Beijing, Xi\'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.',
   keywords: [
     'China itinerary 2 weeks',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'classic China tour route'
   ],
   openGraph: {
-    title: 'Perfect 2-Week China Itinerary 2026: Beijing, Xi\'an, Shanghai & More',
+    title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More',
     description: 'Day-by-day 14-day China itinerary covering the Golden Triangle plus pandas and karst landscapes.',
     images: ['/china-itinerary-og.jpg'],
     url: '/blog/china-itinerary-2-weeks-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Perfect 2-Week China Itinerary 2026',
+    title: 'Perfect 2-Week China Itinerary 2027',
     description: 'Day-by-day 14-day China itinerary covering the Golden Triangle plus pandas and karst landscapes.',
     images: ['/china-itinerary-og.jpg']
   },
@@ -272,7 +272,7 @@ export default function ChinaItinerary2Weeks() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "Perfect 2-Week China Itinerary 2026: Beijing, Xi'an, Shanghai & More",
+          title: "Perfect 2-Week China Itinerary 2027: Beijing, Xi'an, Shanghai & More",
           description: "The ultimate 14-day China itinerary for 2026: Beijing, Xi'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.",
           image: "/china-itinerary-og.jpg",
           author: "China Travel Team",
@@ -296,6 +296,20 @@ export default function ChinaItinerary2Weeks() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-payment-apps-guide-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Payment apps in China: Alipay and WeChat setup</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/best-time-to-visit" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Best time to visit China</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

@@ -7,10 +7,10 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Visa Requirements 2026 - Complete Guide & Application Process | Chinese Attractions',
-  description: 'China visa 2026 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast! Updated January 2026.',
+  title: 'China Visa Requirements 2027: Visa-Free Extended to 2028 for 49 Countries | Chinese Attractions',
+  description: 'China visa-free entry extended to December 2028 for 49 countries including UK and Canada — 30 days, no visa needed. Americans still need one: full L visa process, fees and requirements inside.',
   keywords: [
-    'China visa 2025',
+    'China visa free 2027',
     'China visa requirements',
     'China tourist visa',
     'China visa application',
@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     'China visa online',
     'China visa for Americans',
     'China visa for Europeans',
-    'China visa guide 2025',
+    'is China still visa free in 2027',
     'China travel visa'
   ],
   openGraph: {
-    title: 'China Visa Requirements 2026 - Complete Guide & Application Process',
+    title: 'China Visa Requirements 2027: Visa-Free Extended to 2028 for 49 Countries',
     description: 'China visa 2026 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
     images: ['/china-visa-2025-og.jpg'],
     url: '/blog/china-visa-requirements-2025',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China Visa Requirements 2026 - Complete Guide & Application Process',
+    title: 'China Visa Requirements 2027: Visa-Free Extended to 2028 for 49 Countries',
     description: 'China visa 2026 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
     images: ['/china-visa-2025-og.jpg']
   },
@@ -188,14 +188,14 @@ export default function ChinaVisa2025Page() {
           <div className="max-w-4xl mx-auto text-center">
             <div className="flex items-center justify-center mb-6">
               <FileText className="w-8 h-8 mr-3 text-jade-200" />
-              <span className="text-jade-200 font-semibold text-lg">Updated January 2026</span>
+              <span className="text-jade-200 font-semibold text-lg">Updated December 2026 — visa-free extended to 2028</span>
             </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
               China Visa Requirements
-              <span className="block text-jade-200">2026 Complete Guide</span>
+              <span className="block text-jade-200">2027: Visa-Free for 49 Countries</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-jade-200">
-              Everything you need to know to get your China visa approved quickly and easily
+              The December 2026 extension changes everything — most travelers now skip the visa entirely
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="#visa-types" className="btn-primary bg-white text-jade-700 hover:bg-jade-50">
@@ -209,6 +209,61 @@ export default function ChinaVisa2025Page() {
           </div>
         </div>
       </section>
+
+      {/* BREAKING: December 2026 visa-free extension */}
+      <section className="py-12 bg-gradient-to-b from-red-50 to-paper-100 border-b-4 border-red-600">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
+              <div className="bg-red-600 text-white px-8 py-4">
+                <h2 className="text-2xl md:text-3xl font-bold">December 2026: Visa-Free Entry Extended to December 31, 2028</h2>
+              </div>
+              <div className="p-8">
+                <p className="text-lg text-gray-800 mb-4">
+                  On December 1, 2026, China&apos;s Ministry of Foreign Affairs announced the extension of its unilateral
+                  visa-free policy <strong>until December 31, 2028</strong> — removing the expiry cliff that was set for the
+                  end of 2026. Ordinary passport holders from <strong>49 countries</strong> can enter China without any visa
+                  for tourism, business, family visits, exchanges or transit, for stays of up to <strong>30 days</strong>.
+                </p>
+                <p className="text-lg text-gray-800 mb-4">
+                  The biggest news for anglophone travelers: the <strong>United Kingdom, Canada, Russia and Sweden</strong> joined
+                  the list in this round. They arrive alongside France, Germany, Spain, Italy, the Netherlands, Switzerland,
+                  Ireland, Austria, Belgium, Poland, Portugal, Greece, Norway, Finland, Denmark, Australia, New Zealand, Japan,
+                  South Korea, Brazil, Argentina, Chile and two dozen more.
+                </p>
+                <div className="bg-amber-50 border-l-4 border-amber-500 p-5 mb-4">
+                  <p className="text-gray-800 font-semibold mb-1">Americans: this does not include the United States.</p>
+                  <p className="text-gray-700">
+                    US passport holders still need a visa before travel — the full L visa process below applies to you.
+                    One partial exception: the <strong>240-hour (10-day) visa-free transit</strong> scheme, which covers US
+                    travelers transiting through China to a third country. Everyone else on the 49-country list can stop
+                    reading the application sections and start planning.
+                  </p>
+                </div>
+                <div className="grid md:grid-cols-3 gap-4 mt-6">
+                  <div className="bg-green-50 rounded-xl p-5 text-center">
+                    <p className="text-3xl font-bold text-green-700">49</p>
+                    <p className="text-sm text-gray-600">countries visa-free</p>
+                  </div>
+                  <div className="bg-green-50 rounded-xl p-5 text-center">
+                    <p className="text-3xl font-bold text-green-700">30 days</p>
+                    <p className="text-sm text-gray-600">maximum stay per entry</p>
+                  </div>
+                  <div className="bg-green-50 rounded-xl p-5 text-center">
+                    <p className="text-3xl font-bold text-green-700">Dec 2028</p>
+                    <p className="text-sm text-gray-600">policy now valid until</p>
+                  </div>
+                </div>
+                <p className="text-sm text-gray-500 mt-6">
+                  Verified at the source: China Ministry of Foreign Affairs notice of December 1, 2026, and National
+                  Immigration Administration policy interpretation — not secondhand travel blogs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <InlineBookCTA partner="gyg" heading="Visa sorted? Book the fun part" sub="Top-rated tours · Free cancellation" cta="Browse China tours" />
 
       {/* Transit checker strip — many readers only need the 240h permit */}
@@ -514,7 +569,7 @@ export default function ChinaVisa2025Page() {
       <SchemaMarkup 
         type="article"
         data={{
-          title: "China Visa Requirements 2025 - Complete Guide & Application Process",
+          title: "China Visa Requirements 2027 - Complete Guide & Application Process",
           description: "China visa 2025 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast! Updated January 2025.",
           image: "/china-visa-2025-og.jpg",
           author: "Visa Expert Team",
@@ -539,6 +594,24 @@ export default function ChinaVisa2025Page() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-travel-insurance-guide-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China travel insurance guide</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/china-safety-tips-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China safety tips for travelers</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/cheap-flights-china-2025" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">Cheap flights to China: the booking playbook</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }

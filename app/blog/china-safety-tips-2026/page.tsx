@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Is China Safe for Tourists? 2026 Safety Guide & Scam Alerts | Chinese Attractions',
+  title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts | Chinese Attractions',
   description: 'China safety guide 2026: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.',
   keywords: [
     'is China safe for tourists',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'China travel warnings 2026'
   ],
   openGraph: {
-    title: 'Is China Safe for Tourists? 2026 Safety Guide & Scam Alerts',
+    title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts',
     description: 'Real risks, common scams, health tips, and emergency numbers — the honest China safety guide.',
     images: ['/china-safety-og.jpg'],
     url: '/blog/china-safety-tips-2026',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Is China Safe for Tourists? 2026 Safety Guide',
+    title: 'Is China Safe for Tourists? 2027 Safety Guide',
     description: 'Real risks, common scams, and emergency numbers for China travel.',
     images: ['/china-safety-og.jpg']
   },
@@ -299,7 +299,7 @@ export default function ChinaSafetyTips() {
       <SchemaMarkup
         type="article"
         data={{
-          title: "Is China Safe for Tourists? 2026 Safety Guide & Scam Alerts",
+          title: "Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts",
           description: "China safety guide 2026: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.",
           image: "/china-safety-og.jpg",
           author: "China Travel Team",
@@ -323,6 +323,20 @@ export default function ChinaSafetyTips() {
           ]
         }}
       />
+    
+ <section className="container mx-auto px-4 py-10">
+ <h2 className="text-2xl font-bold mb-6 text-gray-900">Keep planning your trip</h2>
+ <div className="grid md:grid-cols-3 gap-4">
+ <a href="/blog/china-esim-vpn-guide-2026" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China eSIM and VPN guide — stay connected</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ <a href="/blog/china-visa-requirements-2025" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500">
+ <span className="font-semibold text-gray-800">China visa requirements 2027 — visa-free extended to 2028</span>
+ <span className="text-sm text-red-600">Read the guide →</span>
+ </a>
+ </div>
+ </section>
     </div>
   )
 }
