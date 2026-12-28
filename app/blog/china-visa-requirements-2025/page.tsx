@@ -256,7 +256,8 @@ export default function ChinaVisa2025Page() {
                 </div>
                 <p className="text-sm text-gray-500 mt-6">
                   Verified at the source: China Ministry of Foreign Affairs notice of December 1, 2026, and National
-                  Immigration Administration policy interpretation — not secondhand travel blogs.
+                  Immigration Administration policy interpretation —
+                  or read the <Link href="/blog/china-visa-free-countries" className="text-red-700 font-semibold underline">complete visa-free countries guide</Link> with the full 49-country list and the 240-hour transit playbook. — not secondhand travel blogs.
                 </p>
               </div>
             </div>
