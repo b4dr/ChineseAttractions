@@ -91,6 +91,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'cheap-flights-china-2025',
     'china-travel-insurance-guide-2026',
     'china-visa-requirements-2025',
+    'china-visa-free-countries',
     'china-payment-apps-guide-2026',
     'china-esim-vpn-guide-2026',
     'china-high-speed-rail-guide-2026',
