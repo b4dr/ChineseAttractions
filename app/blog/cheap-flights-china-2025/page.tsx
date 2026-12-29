@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'Cheap Flights to China 2027: Best Deals & Booking Tips | Chinese Attractions',
-  description: 'Find the cheapest flights to China in 2026! Compare airlines, discover the best booking times, and get exclusive deals on Trip.com. Flights from €399 round trip.',
+  description: 'Find the cheapest flights to China in 2027! Compare airlines, discover the best booking times, and get exclusive deals on Trip.com. Flights from €399 round trip.',
   keywords: 'cheap flights china 2025, flights to beijing, flights to shanghai, trip.com china, best time book china flights, china airline deals, budget travel china',
   openGraph: {
     title: 'Cheap Flights to China 2027: Ultimate Booking Guide',

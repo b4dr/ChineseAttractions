@@ -7,18 +7,18 @@ import GetYourGuideWidget from '@/components/GetYourGuideWidget';
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Travel Blog 2026 | Expert Guides & Insider Stories | Chinese Attractions',
+  title: 'China Travel Blog 2027 | Expert Guides & Insider Stories | Chinese Attractions',
   description: 'Discover China through our premium travel magazine. Expert guides, insider stories, cultural deep-dives, and exclusive experiences across China\'s most incredible destinations.',
   keywords: 'china travel blog 2025, china travel magazine, beijing insider guide, shanghai travel stories, xi\'an cultural guide, china travel experts, chinese attractions blog, china itinerary planning, best china destinations, china travel inspiration',
   openGraph: {
-    title: 'China Travel Blog 2026 | Expert Guides & Insider Stories',
+    title: 'China Travel Blog 2027 | Expert Guides & Insider Stories',
     description: 'Your premium travel magazine for exploring China with expert insights and insider stories',
     type: 'website',
     images: ['/blog-og-image.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'China Travel Blog 2026 | Expert Guides & Insider Stories',
+    title: 'China Travel Blog 2027 | Expert Guides & Insider Stories',
     description: 'Your premium travel magazine for exploring China',
     images: ['/blog-og-image.jpg'],
   },
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 const featuredArticles = [
   {
     id: 0,
-    title: 'Cheap Flights to China 2026: Best Deals & Booking Tips',
+    title: 'Cheap Flights to China 2027: Best Deals & Booking Tips',
     excerpt: 'Find the cheapest flights to China from €399! Compare airlines, discover the best booking times, and get exclusive deals. Save hundreds with our insider tips!',
     image: '/images/blog/cheap-flights-china-2025.jpg',
     author: 'Travel Deals Team',
@@ -50,7 +50,7 @@ const featuredArticles = [
   },
   {
     id: 1,
-    title: 'China Travel Insurance Guide 2026: Essential Protection',
+    title: 'China Travel Insurance Guide 2027: Essential Protection',
     excerpt: 'Don\'t travel to China without insurance! Complete guide to coverage, medical costs, and the best policies. Get protected with AXA from just €2/day.',
     image: '/images/blog/china-travel-insurance-2025.jpg',
     author: 'Insurance Expert Team',
@@ -69,7 +69,7 @@ const featuredArticles = [
   },
   {
     id: 2,
-    title: 'Chinese New Year 2026: Ultimate Travel Guide & Celebrations',
+    title: 'Chinese New Year 2027: Ultimate Travel Guide & Celebrations',
     excerpt: 'Experience the magic of Spring Festival in China! Discover the best destinations, traditional celebrations, temple fairs, and exclusive tours for February 10-17, 2025.',
     image: '/images/blog/chinese-new-year-2025.jpg',
     author: 'Li Ming',
@@ -88,7 +88,7 @@ const featuredArticles = [
   },
   {
     id: 3,
-    title: 'China Visa Requirements 2026: Complete Application Guide',
+    title: 'China Visa Requirements 2027: Complete Application Guide',
     excerpt: 'Everything you need to know to get your China visa approved quickly! Requirements, fees, processing time, and step-by-step application process updated for 2025.',
     image: '/images/blog/china-visa-2025.jpg',
     author: 'Visa Expert Team',
@@ -162,7 +162,7 @@ const featuredArticles = [
 const travelGuides = [
   {
     id: 4,
-    title: 'Essential China Travel Tips: Insider Secrets for 2026',
+    title: 'Essential China Travel Tips: Insider Secrets for 2027',
     excerpt: 'Master the art of traveling in China with our comprehensive guide covering visas, cultural etiquette, transportation, and money-saving tips.',
     image: '/images/blog/china-travel-tips.jpg',
     author: 'Sarah Chen',
@@ -222,7 +222,7 @@ const travelGuides = [
   },
   {
     id: 11,
-    title: 'China Payment Apps Guide 2026: Alipay & WeChat Pay for Tourists',
+    title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists',
     excerpt: 'China runs on QR codes, not cards. Set up Alipay and WeChat Pay with your foreign card before you land — the complete tourist payment guide.',
     image: '/images/blog/china-payment-apps.jpg',
     author: 'China Travel Team',
@@ -238,7 +238,7 @@ const travelGuides = [
   },
   {
     id: 12,
-    title: 'China eSIM & VPN Guide 2026: Internet Access for Tourists',
+    title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists',
     excerpt: 'Google, WhatsApp, and Instagram are blocked. Best eSIMs with built-in VPN and exactly what to set up before flying to China.',
     image: '/images/blog/china-esim-vpn.jpg',
     author: 'China Travel Team',
@@ -254,7 +254,7 @@ const travelGuides = [
   },
   {
     id: 13,
-    title: 'China High-Speed Rail Guide 2026: Booking, Stations & Tips',
+    title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips',
     excerpt: '45,000 km of bullet trains at 350 km/h. How to book tickets as a foreigner, choose seat classes, and navigate stations like a local.',
     image: '/images/blog/china-rail.jpg',
     author: 'China Travel Team',
@@ -270,7 +270,7 @@ const travelGuides = [
   },
   {
     id: 14,
-    title: 'Perfect 2-Week China Itinerary 2026: Beijing, Xi\'an, Shanghai & More',
+    title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More',
     excerpt: 'The classic route optimized day by day: Beijing, Xi\'an, Chengdu, Guilin, and Shanghai with train routes and booking tips.',
     image: '/images/blog/china-itinerary.jpg',
     author: 'China Travel Team',
@@ -287,7 +287,7 @@ const travelGuides = [
   },
   {
     id: 15,
-    title: 'China Travel Cost 2026: Real Budget Breakdown Per Day',
+    title: 'China Travel Cost 2027: Real Budget Breakdown Per Day',
     excerpt: 'What a China trip actually costs per day at every budget level — real prices for hotels, food, trains, and attractions.',
     image: '/images/blog/china-cost.jpg',
     author: 'China Travel Team',
@@ -303,7 +303,7 @@ const travelGuides = [
   },
   {
     id: 16,
-    title: 'Is China Safe for Tourists? 2026 Safety Guide & Scam Alerts',
+    title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts',
     excerpt: 'The honest safety guide: real risks, the 5 scams that target tourists, health tips, and emergency numbers to save.',
     image: '/images/blog/china-safety.jpg',
     author: 'China Travel Team',

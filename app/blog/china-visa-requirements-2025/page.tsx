@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'China Visa Requirements 2027: Visa-Free Extended to 2028 for 49 Countries',
-    description: 'China visa 2026 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
+    description: 'China visa 2027 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
     images: ['/china-visa-2025-og.jpg'],
     url: '/blog/china-visa-requirements-2025',
     type: 'article'
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'China Visa Requirements 2027: Visa-Free Extended to 2028 for 49 Countries',
-    description: 'China visa 2026 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
+    description: 'China visa 2027 guide: Requirements, application process, fees, processing time. Get your China tourist visa approved fast!',
     images: ['/china-visa-2025-og.jpg']
   },
   alternates: {

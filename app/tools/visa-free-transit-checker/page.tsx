@@ -7,7 +7,7 @@ import SchemaMarkup from '@/components/SchemaMarkup'
 import { TRANSIT_PORTS, STAY_HOURS } from '@/lib/transitRules'
 
 export const metadata: Metadata = {
-  title: 'China 240-Hour Visa-Free Transit Checker — Do I Qualify? (2026)',
+  title: 'China 240-Hour Visa-Free Transit Checker — Do I Qualify? (2027)',
   description:
     'Free eligibility checker for China\'s 240-hour (10-day) visa-free transit: pick your nationality, entry port and itinerary to see instantly if you qualify — plus the rules airlines actually enforce.',
   keywords: [

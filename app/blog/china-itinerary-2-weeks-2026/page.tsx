@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More | Chinese Attractions',
-  description: 'The ultimate 14-day China itinerary for 2026: Beijing, Xi\'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.',
+  description: 'The ultimate 14-day China itinerary for 2027: Beijing, Xi\'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.',
   keywords: [
     'China itinerary 2 weeks',
     '14 days in China',
@@ -273,7 +273,7 @@ export default function ChinaItinerary2Weeks() {
         type="article"
         data={{
           title: "Perfect 2-Week China Itinerary 2027: Beijing, Xi'an, Shanghai & More",
-          description: "The ultimate 14-day China itinerary for 2026: Beijing, Xi'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.",
+          description: "The ultimate 14-day China itinerary for 2027: Beijing, Xi'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.",
           image: "/china-itinerary-og.jpg",
           author: "China Travel Team",
           authorTitle: "China Travel Specialists",

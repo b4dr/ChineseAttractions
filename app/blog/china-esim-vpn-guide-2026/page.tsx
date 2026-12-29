@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists | Chinese Attractions',
-  description: 'How to get internet in China in 2026: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.',
+  description: 'How to get internet in China in 2027: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.',
   keywords: [
     'China eSIM',
     'China VPN 2026',
@@ -284,7 +284,7 @@ export default function ChinaEsimVpnGuide() {
         type="article"
         data={{
           title: "China eSIM & VPN Guide 2027: Internet Access for Tourists",
-          description: "How to get internet in China in 2026: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.",
+          description: "How to get internet in China in 2027: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.",
           image: "/china-esim-vpn-og.jpg",
           author: "China Travel Team",
           authorTitle: "China Travel Specialists",

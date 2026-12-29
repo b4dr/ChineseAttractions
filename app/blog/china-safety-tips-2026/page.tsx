@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts | Chinese Attractions',
-  description: 'China safety guide 2026: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.',
+  description: 'China safety guide 2027: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.',
   keywords: [
     'is China safe for tourists',
     'China travel safety',
@@ -300,7 +300,7 @@ export default function ChinaSafetyTips() {
         type="article"
         data={{
           title: "Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts",
-          description: "China safety guide 2026: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.",
+          description: "China safety guide 2027: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.",
           image: "/china-safety-og.jpg",
           author: "China Travel Team",
           authorTitle: "China Travel Specialists",

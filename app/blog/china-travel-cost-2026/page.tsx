@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'China Travel Cost 2027: Real Budget Breakdown Per Day | Chinese Attractions',
-  description: 'How much does a China trip cost in 2026? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.',
+  description: 'How much does a China trip cost in 2027? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.',
   keywords: [
     'China travel cost',
     'China trip budget',
@@ -281,7 +281,7 @@ export default function ChinaTravelCost() {
         type="article"
         data={{
           title: "China Travel Cost 2027: Real Budget Breakdown Per Day",
-          description: "How much does a China trip cost in 2026? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.",
+          description: "How much does a China trip cost in 2027? Real daily budgets for backpackers, mid-range, and comfort travelers — hotels, food, transport, and attraction prices.",
           image: "/china-cost-og.jpg",
           author: "China Travel Team",
           authorTitle: "China Travel Specialists",

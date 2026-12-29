@@ -8,7 +8,7 @@ import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
   title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists | Chinese Attractions',
-  description: 'How to pay in China as a tourist in 2026: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.',
+  description: 'How to pay in China as a tourist in 2027: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.',
   keywords: [
     'China payment apps',
     'Alipay for tourists',
@@ -351,7 +351,7 @@ export default function ChinaPaymentAppsGuide() {
         type="article"
         data={{
           title: "China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists",
-          description: "How to pay in China as a tourist in 2026: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.",
+          description: "How to pay in China as a tourist in 2027: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.",
           image: "/china-payment-apps-og.jpg",
           author: "China Travel Team",
           authorTitle: "China Travel Specialists",
