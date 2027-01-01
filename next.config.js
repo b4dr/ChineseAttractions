@@ -48,6 +48,13 @@ const nextConfig = {
   // Redirects for SEO
   async redirects() {
     return [
+      // Canonical host: www -> apex (duplicate host detecte au scan 2027-01-01)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.chineseattractions.com" }],
+        destination: "https://chineseattractions.com/:path*",
+        permanent: true,
+      },
       {
         source: '/home',
         destination: '/',
