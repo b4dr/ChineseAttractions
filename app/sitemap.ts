@@ -13,19 +13,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/blog`,
+      url: `${baseUrl}/blog/`,
       lastModified: currentDate,
       changeFrequency: 'daily' as const,
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/attractions`,
+      url: `${baseUrl}/attractions/`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/cities`,
+      url: `${baseUrl}/cities/`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
       priority: 0.8,
@@ -124,7 +124,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'terms',
     'affiliate-disclosure'
   ].map(page => ({
-    url: `${baseUrl}/${page}`,
+    url: `${baseUrl}/${page}/`,
     lastModified: currentDate,
     changeFrequency: 'monthly' as const,
     priority: 0.3,
@@ -138,5 +138,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cities,
     ...travelGuides,
     ...staticPages
-  ]
+  ].map(e => ({ ...e, url: e.url.endsWith('/') ? e.url : e.url + '/' }))
+  // trailingSlash: true dans next.config — le sitemap doit lister les URLs finales (scan 2027-01-01)
 }

@@ -77,9 +77,9 @@ export default function Navigation() {
               <span className="text-white font-bold text-lg md:text-xl">中</span>
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-xl md:text-2xl font-bold text-gradient">
+              <span className="block text-xl md:text-2xl font-bold text-gradient">
                 Chinese Attractions
-              </h1>
+              </span>
               <p className="text-xs text-gray-600 -mt-1">
                 Discover Amazing China
               </p>
