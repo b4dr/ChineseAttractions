@@ -74,6 +74,17 @@ const nextConfig = {
       // Old legal slugs → current pages
       { source: '/privacy-policy/', destination: '/privacy/', permanent: true },
       { source: '/terms-of-service/', destination: '/terms/', permanent: true },
+      // === Jan 2027: legacy pre-acquisition travel site (Wayback CDX — 147 dead URLs) ===
+      // Badaling Great Wall Q&A cluster -> attraction hub
+      { source: '/Badaling-Great-Wall.html', destination: '/attractions/great-wall-china/', permanent: true },
+      { source: '/Badaling-Great-Wall/:path*', destination: '/attractions/great-wall-china/', permanent: true },
+      // Beijing city cluster (~80 pages: itineraries, stations, airport, trains)
+      { source: '/beijing.html', destination: '/cities/beijing/', permanent: true },
+      { source: '/beijing/:path*', destination: '/cities/beijing/', permanent: true },
+      // misc legacy
+      { source: '/Beijing-Hangzhou-Grand-Canal.html', destination: '/cities/hangzhou/', permanent: true },
+      { source: '/about-Us.html', destination: '/about/', permanent: true },
+      { source: '/about-Us/:path*', destination: '/about/', permanent: true },
       // Blog category index pages are not implemented — send to the blog hub
       { source: '/blog/category/:slug/', destination: '/blog/', permanent: true },
     ]
