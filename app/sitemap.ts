@@ -108,6 +108,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'harbin-ice-festival-guide',
     'ancient-chinese-attractions',
     'china-240-hour-transit-guide',
+    'china-ceta-guide',
   ].map(guide => ({
     url: `${baseUrl}/blog/${guide}`,
     lastModified: currentDate,

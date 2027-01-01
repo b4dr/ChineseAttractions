@@ -135,6 +135,36 @@ export default function ChinaVisaFreePage() {
         </div>
       </section>
 
+      {/* C-ETA breaking news */}
+      <section className="py-12 bg-red-50 border-y-4 border-red-600">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="flex items-center gap-3 mb-4">
+              <AlertCircle className="w-8 h-8 text-red-600 flex-shrink-0" />
+              <h2 className="text-3xl font-bold text-gray-900">New layer just announced: the C-ETA declaration</h2>
+            </div>
+            <p className="text-lg text-gray-800 mb-4">
+              On <strong>December 31, 2026</strong> — the same week the extension was confirmed — Chinese embassies published
+              a second wave of notices: visa-free entry now gets an electronic pre-travel declaration, the
+              <strong> China Electronic Travel Authorization (C-ETA)</strong>. It launches <strong>January 4, 2027</strong> for
+              visa-free travelers from <strong>Japan, South Korea, New Zealand and Peru</strong>, becomes
+              <strong> mandatory for them on April 1, 2027</strong>, and is filed once every two years on the official MFA portal.
+            </p>
+            <p className="text-lg text-gray-800 mb-4">
+              If your country is on the list above but is not one of those four — nothing is required of you today.
+              But this is how these systems always go: pilot first, expansion after. Check before you fly, and read the
+              full breakdown — timeline, portal, what is confirmed vs. what is still unknown — in our dedicated guide.
+            </p>
+            <div className="text-center mt-6">
+              <Link href="/blog/china-ceta-guide" className="inline-flex items-center bg-red-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-red-700 transition-colors">
+                Read the C-ETA guide
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Rules */}
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">

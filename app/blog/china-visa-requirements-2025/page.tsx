@@ -618,6 +618,7 @@ export default function ChinaVisa2025Page() {
         <h2 className="text-2xl font-bold mb-6 text-gray-900">Go deeper</h2>
         <div className="grid md:grid-cols-3 gap-4">
           <a href="/blog/china-240-hour-transit-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">The 240-hour visa-free transit explained</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
+          <a href="/blog/china-ceta-guide" className="block bg-white rounded-lg p-4 shadow hover:shadow-md transition-shadow border-l-4 border-red-500"><span className="font-semibold text-gray-800">New: the C-ETA electronic travel authorization</span><span className="text-sm text-red-600 block mt-1">Read the guide →</span></a>
         </div>
       </section>
     </div>
