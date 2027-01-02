@@ -80,8 +80,6 @@ export default function RootLayout({
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="linkavista" content="link-2130-3950" />
-        <title>Chinese Attractions - Discover China&apos;s Wonders</title>
-        <meta name="description" content="Explore the best attractions and destinations in China for 2025. Plan your trip with our expert travel guides and book tours with GetYourGuide." />
         {/* Icons, apple-touch-icon, manifest and OG image are auto-injected
             by app/ file conventions (icon.svg, favicon.ico, apple-icon.png,
             manifest.ts, opengraph-image.jpg) — public/ is gitignored. */}
