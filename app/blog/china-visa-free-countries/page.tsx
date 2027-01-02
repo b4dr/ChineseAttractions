@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Visa-Free Countries 2027: The Full 49-Country List (Valid to Dec 2028) | Chinese Attractions',
+  title: 'China Visa-Free Countries 2027: The Full 49-Country List (Valid to Dec 2028)',
   description: 'China visa-free entry explained for 2027: the 49 eligible countries, 30-day rules, what is still forbidden, and how Americans can use the 240-hour transit instead. Verified at official sources.',
   keywords: [
     'china visa free countries',

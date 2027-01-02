@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More | Chinese Attractions',
+  title: 'Perfect 2-Week China Itinerary 2027: Beijing, Xi\'an, Shanghai & More',
   description: 'The ultimate 14-day China itinerary for 2027: Beijing, Xi\'an, Chengdu, Guilin, and Shanghai with day-by-day plans, train routes, and booking tips.',
   keywords: [
     'China itinerary 2 weeks',

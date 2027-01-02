@@ -7,7 +7,7 @@ import GetYourGuideWidget from '@/components/GetYourGuideWidget';
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Travel Blog 2027 | Expert Guides & Insider Stories | Chinese Attractions',
+  title: 'China Travel Blog 2027 | Expert Guides & Insider Stories',
   description: 'Discover China through our premium travel magazine. Expert guides, insider stories, cultural deep-dives, and exclusive experiences across China\'s most incredible destinations.',
   keywords: 'china travel blog 2025, china travel magazine, beijing insider guide, shanghai travel stories, xi\'an cultural guide, china travel experts, chinese attractions blog, china itinerary planning, best china destinations, china travel inspiration',
   openGraph: {

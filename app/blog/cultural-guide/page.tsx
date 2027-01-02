@@ -5,7 +5,7 @@ import { Heart, Users, Utensils, Gift, Sparkles, Calendar, BookOpen, Globe, Exte
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Cultural Guide 2024 | Traditions, Etiquette & Customs | Chinese Attractions',
+  title: 'China Cultural Guide 2024 | Traditions, Etiquette & Customs',
   description: 'Complete guide to Chinese culture, traditions, and etiquette. Learn about festivals, customs, social norms, and cultural insights for respectful travel in China.',
   keywords: 'china culture guide, chinese traditions, china etiquette, chinese customs, china festivals, chinese social norms, china cultural tips, chinese manners, china respect',
   openGraph: {

@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China’s 240-Hour Visa-Free Transit 2027: The 10-Day Rule Explained for Americans and Everyone Else | Chinese Attractions',
+  title: 'China’s 240-Hour Visa-Free Transit 2027: The 10-Day Rule Explained for Americans and Everyone Else',
   description: 'The complete 240-hour transit guide: how the 10-day visa-free entry works, the third-country rule that decides everything, 65 ports explained, and itineraries that qualify.',
   keywords: [
     '240 hour transit china',

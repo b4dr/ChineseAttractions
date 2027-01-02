@@ -3,11 +3,11 @@ import { Metadata } from 'next';
 import { MapPin, Users, Award, Globe, Heart, Star } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'About Us - Chinese Attractions | Your Guide to China',
+  title: 'About Us | Your Guide to China',
   description: 'Learn about Chinese Attractions, your trusted guide to exploring the wonders of China. Discover our mission, values, and commitment to helping travelers.',
   keywords: 'about chinese attractions, china travel guide, travel company, tourism china',
   openGraph: {
-    title: 'About Us - Chinese Attractions',
+    title: 'About Us',
     description: 'Your trusted guide to exploring the wonders of China',
     type: 'website',
   },

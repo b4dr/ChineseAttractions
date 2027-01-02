@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Which Great Wall Section to Visit 2027: Badaling vs Mutianyu vs Jinshanling (Honest Comparison) | Chinese Attractions',
+  title: 'Which Great Wall Section to Visit 2027: Badaling vs Mutianyu vs Jinshanling (Honest Comparison)',
   description: 'The Great Wall section chooser: Badaling crowds vs Mutianyu balance vs Jinshanling wild beauty — which one fits your trip, honestly compared with logistics.',
   keywords: [
     'which great wall section to visit',

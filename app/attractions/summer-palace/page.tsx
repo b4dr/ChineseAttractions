@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Summer Palace - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Summer Palace - Complete Travel Guide 2024',
   description: 'Explore the Summer Palace with our comprehensive guide. Book tours, discover imperial gardens, and visit Beijing\'s most beautiful royal retreat.',
   keywords: [
     'Summer Palace',

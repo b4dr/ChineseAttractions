@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Chengdu Panda Base Guide 2027: When to Go, What You’ll See, and Is It Worth It | Chinese Attractions',
+  title: 'Chengdu Panda Base Guide 2027: When to Go, What You’ll See, and Is It Worth It',
   description: 'The honest Chengdu Research Base guide: why morning is everything, what the pandas actually do, red pandas, how long you need, and whether the other panda bases are worth it.',
   keywords: [
     'chengdu panda base guide',

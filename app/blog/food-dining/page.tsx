@@ -5,7 +5,7 @@ import { ChefHat, Utensils, Coffee, MapPin, Star, Clock, DollarSign, ExternalLin
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Food & Dining Guide 2024 | Best Chinese Cuisine & Restaurants | Chinese Attractions',
+  title: 'China Food & Dining Guide 2024 | Best Chinese Cuisine & Restaurants',
   description: 'Ultimate guide to Chinese food and dining. Discover regional cuisines, must-try dishes, dining etiquette, food tours, and the best restaurants across China.',
   keywords: 'china food guide, chinese cuisine, china restaurants, beijing food, shanghai dining, chinese dishes, china food tours, chinese cooking, china street food, regional chinese food',
   openGraph: {

@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips | Chinese Attractions',
+  title: 'China High-Speed Rail Guide 2027: Booking, Stations & Tips',
   description: 'How to ride China\'s high-speed trains in 2027: book tickets as a foreigner on Trip.com or 12306, navigate stations, choose seat classes, and avoid common mistakes.',
   keywords: [
     'China high speed rail',

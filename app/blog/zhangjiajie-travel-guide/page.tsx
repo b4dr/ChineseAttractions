@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Zhangjiajie Travel Guide 2027: Avatar Mountains, Golden Whip Stream and the Glass Bridge | Chinese Attractions',
+  title: 'Zhangjiajie Travel Guide 2027: Avatar Mountains, Golden Whip Stream and the Glass Bridge',
   description: 'The complete Zhangjiajie guide: national forest park areas explained, Golden Whip Stream, how many days you need, tickets, and when the Avatar mountains are actually visible.',
   keywords: [
     'zhangjiajie travel guide',

@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations | Chinese Attractions',
+  title: 'Chinese New Year 2027 Travel Guide - Best Destinations & Celebrations',
   description: 'Chinese New Year 2027 in China: Saturday February 6, Year of the Fire Goat. Best destinations, temple fairs, travel survival tips and tours — the complete Spring Festival guide.',
   keywords: [
     'Chinese New Year 2027',

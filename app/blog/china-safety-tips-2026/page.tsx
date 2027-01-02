@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts | Chinese Attractions',
+  title: 'Is China Safe for Tourists? 2027 Safety Guide & Scam Alerts',
   description: 'China safety guide 2027: real risks for tourists, common scams to avoid, health tips, emergency numbers, and why China is safer than you think.',
   keywords: [
     'is China safe for tourists',

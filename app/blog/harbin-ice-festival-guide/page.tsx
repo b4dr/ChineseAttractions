@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Harbin Ice Festival 2027: Dates, Tickets, and Surviving the Cold (Honest Guide) | Chinese Attractions',
+  title: 'Harbin Ice Festival 2027: Dates, Tickets, and Surviving the Cold (Honest Guide)',
   description: 'The complete Harbin Ice and Snow Festival guide: what the three venues are, when to go in January-February, how cold it really gets, and whether it is worth the detour.',
   keywords: [
     'harbin ice festival 2027',

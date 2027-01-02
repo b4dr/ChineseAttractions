@@ -3,11 +3,11 @@ import { Metadata } from 'next';
 import { Mail, Phone, MapPin, Clock, MessageCircle, Send } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contact Us - Chinese Attractions | Get in Touch',
+  title: 'Contact Us | Get in Touch',
   description: 'Contact Chinese Attractions for travel inquiries, support, or partnership opportunities. We\'re here to help plan your perfect China adventure.',
   keywords: 'contact chinese attractions, china travel support, travel inquiries, customer service',
   openGraph: {
-    title: 'Contact Us - Chinese Attractions',
+    title: 'Contact Us',
     description: 'Get in touch with our travel experts for your China adventure',
     type: 'website',
   },

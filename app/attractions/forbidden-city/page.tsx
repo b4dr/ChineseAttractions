@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Forbidden City - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Forbidden City - Complete Travel Guide 2024',
   description: 'Explore the Forbidden City with our comprehensive guide. Book tours, discover imperial history, and visit the world\'s largest palace complex.',
   keywords: [
     'Forbidden City',

@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Great Wall of China - Complete Travel Guide 2027 | Chinese Attractions',
+  title: 'Great Wall of China - Complete Travel Guide 2027',
   description: 'Great Wall of China 2027 Guide: Book skip-the-line tours, insider tips, best sections to visit. Save 2+ hours with cable car access. Expert local guides included!',
   keywords: [
     'Great Wall of China',

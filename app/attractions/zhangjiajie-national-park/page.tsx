@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Zhangjiajie National Park - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Zhangjiajie National Park - Complete Travel Guide 2024',
   description: 'Explore Zhangjiajie National Park with our comprehensive guide. Book tours, discover Avatar mountains, and experience China\'s most spectacular natural wonder.',
   keywords: [
     'Zhangjiajie National Park',

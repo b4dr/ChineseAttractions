@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists | Chinese Attractions',
+  title: 'China Payment Apps Guide 2027: Alipay & WeChat Pay for Tourists',
   description: 'How to pay in China as a tourist in 2027: set up Alipay and WeChat Pay with foreign cards, where cash still works, and the payment mistakes to avoid.',
   keywords: [
     'China payment apps',

@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Terracotta Army Visitor Guide 2027: Tickets, Pits, and How to Get There from Xi’an | Chinese Attractions',
+  title: 'Terracotta Army Visitor Guide 2027: Tickets, Pits, and How to Get There from Xi’an',
   description: 'The complete Terracotta Army visitor guide: what the 8,000 warriors actually are, which pits matter, how to get there from Xi’an, and the mistakes that waste your visit.',
   keywords: [
     'terracotta army tickets',

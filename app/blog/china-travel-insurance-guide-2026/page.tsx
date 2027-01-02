@@ -7,7 +7,7 @@ import { AFFILIATE_LINKS } from '@/lib/affiliates';
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China Travel Insurance Guide 2027: Best Coverage for Your Trip | Chinese Attractions',
+  title: 'China Travel Insurance Guide 2027: Best Coverage for Your Trip',
   description: 'Complete guide to travel insurance for China in 2027. Compare the best policies, understand coverage requirements, medical costs, and get protected with AXA travel insurance from €2/day.',
   keywords: 'china travel insurance 2025, best travel insurance china, axa travel insurance, medical insurance china, trip cancellation insurance, china visa insurance requirements, travel protection china',
   openGraph: {

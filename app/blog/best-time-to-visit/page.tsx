@@ -5,7 +5,7 @@ import { Sun, Cloud, Snowflake, Umbrella, Thermometer, Users, Calendar, Star, Ex
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Best Time to Visit China 2024 | Weather Guide & Travel Seasons | Chinese Attractions',
+  title: 'Best Time to Visit China 2024 | Weather Guide & Travel Seasons',
   description: 'Discover the best time to visit China with our comprehensive weather guide. Find ideal seasons for Beijing, Shanghai, Xi\'an, Guilin, and more. Expert travel timing advice.',
   keywords: 'best time visit china, china weather, china seasons, beijing weather, shanghai climate, china travel months, china spring autumn, china winter summer, when visit china',
   openGraph: {

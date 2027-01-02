@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China C-ETA 2027: New Electronic Travel Authorization Explained (Launches Jan 4) | Chinese Attractions',
+  title: 'China C-ETA 2027: New Electronic Travel Authorization Explained (Launches Jan 4)',
   description: 'China C-ETA explained: the new electronic travel authorization launches January 4, 2027 for visa-free travelers from Japan, South Korea, New Zealand and Peru — mandatory April 1. What it means for all 49 visa-free countries.',
   keywords: [
     'china c-eta',

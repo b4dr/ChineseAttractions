@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Temple of Heaven - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Temple of Heaven - Complete Travel Guide 2024',
   description: 'Explore the Temple of Heaven with our comprehensive guide. Book tours, discover imperial architecture, and visit Beijing\'s most sacred temple complex.',
   keywords: [
     'Temple of Heaven',

@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: '10 Ancient Chinese Attractions That Are Actually Worth It (2027 Guide) | Chinese Attractions',
+  title: '10 Ancient Chinese Attractions That Are Actually Worth It (2027 Guide)',
   description: 'The honest top 10 ancient attractions in China: beyond the obvious three — the grottoes, buddhas and ancient towns most first-timers never hear about, ranked by real payoff.',
   keywords: [
     'ancient chinese attractions',

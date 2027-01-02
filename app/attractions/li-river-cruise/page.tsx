@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Li River Cruise - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Li River Cruise - Complete Travel Guide 2024',
   description: 'Experience the Li River Cruise with our comprehensive guide. Book tours, discover karst landscapes, and enjoy China\'s most scenic river journey.',
   keywords: [
     'Li River Cruise',

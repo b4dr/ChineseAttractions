@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Giant Panda Base - Complete Travel Guide 2024 | Chinese Attractions',
+  title: 'Giant Panda Base - Complete Travel Guide 2024',
   description: 'Visit the Giant Panda Base with our comprehensive guide. Book tours, meet adorable pandas, and support conservation efforts in Chengdu.',
   keywords: [
     'Giant Panda Base',

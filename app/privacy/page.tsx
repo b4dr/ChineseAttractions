@@ -3,11 +3,11 @@ import { Metadata } from 'next';
 import { Shield, Eye, Lock, Users, Database, Globe } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Chinese Attractions | Your Data Protection',
+  title: 'Privacy Policy | Your Data Protection',
   description: 'Learn how Chinese Attractions protects your privacy and handles your personal data. Read our comprehensive privacy policy and data protection practices.',
   keywords: 'privacy policy, data protection, chinese attractions privacy, user data security',
   openGraph: {
-    title: 'Privacy Policy - Chinese Attractions',
+    title: 'Privacy Policy',
     description: 'Your privacy and data protection are our top priorities',
     type: 'website',
   },

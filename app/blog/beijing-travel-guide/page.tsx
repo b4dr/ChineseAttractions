@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Beijing Travel Guide 2027: The Capital in 3-4 Days, Honestly Planned | Chinese Attractions',
+  title: 'Beijing Travel Guide 2027: The Capital in 3-4 Days, Honestly Planned',
   description: 'The complete Beijing guide: Forbidden City, Great Wall, hutongs and food — the realistic 3-4 day plan, what to book in advance, and the mistakes first-timers make.',
   keywords: [
     'beijing travel guide 2027',

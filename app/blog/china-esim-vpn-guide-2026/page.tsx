@@ -7,7 +7,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists | Chinese Attractions',
+  title: 'China eSIM & VPN Guide 2027: Internet Access for Tourists',
   description: 'How to get internet in China in 2027: best eSIMs with built-in VPN, which VPNs still work, what is blocked, and the setup to do before you fly.',
   keywords: [
     'China eSIM',

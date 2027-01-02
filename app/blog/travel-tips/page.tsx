@@ -20,7 +20,7 @@ type TipCategory = {
 };
 
 export const metadata: Metadata = {
-  title: 'China Travel Tips 2024 | Expert Advice & Essential Guide | Chinese Attractions',
+  title: 'China Travel Tips 2024 | Expert Advice & Essential Guide',
   description: 'Essential China travel tips from experts. Money-saving advice, safety tips, cultural etiquette, visa requirements, and insider secrets for your perfect China trip.',
   keywords: 'china travel tips, china travel advice, china travel guide, beijing travel tips, shanghai travel guide, china visa, china safety, china culture, china money tips, china itinerary planning',
   openGraph: {

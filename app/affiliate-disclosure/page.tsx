@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { Handshake, Shield, ExternalLink } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Affiliate Disclosure - Chinese Attractions',
+  title: 'Affiliate Disclosure',
   description: 'How Chinese Attractions earns money through affiliate partnerships and how it affects our recommendations.',
   robots: { index: true, follow: true },
 };

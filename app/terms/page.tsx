@@ -3,11 +3,11 @@ import { Metadata } from 'next';
 import { FileText, Scale, AlertCircle, CheckCircle, XCircle, Info } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service - Chinese Attractions | Legal Terms',
+  title: 'Terms of Service | Legal Terms',
   description: 'Read the Terms of Service for Chinese Attractions. Understand your rights and responsibilities when using our travel platform and booking services.',
   keywords: 'terms of service, legal terms, chinese attractions terms, user agreement, booking terms',
   openGraph: {
-    title: 'Terms of Service - Chinese Attractions',
+    title: 'Terms of Service',
     description: 'Legal terms and conditions for using our travel services',
     type: 'website',
   },

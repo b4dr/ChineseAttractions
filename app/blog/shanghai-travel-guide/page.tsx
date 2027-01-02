@@ -6,7 +6,7 @@ import { Metadata } from 'next'
 import InlineBookCTA from '@/components/InlineBookCTA'
 
 export const metadata: Metadata = {
-  title: 'Shanghai Travel Guide 2027: The Future and the Concession-Era Soul in 2-3 Days | Chinese Attractions',
+  title: 'Shanghai Travel Guide 2027: The Future and the Concession-Era Soul in 2-3 Days',
   description: 'The complete Shanghai guide: Bund vs Pudong, the French Concession, water towns, and how many days Shanghai really needs on a China itinerary.',
   keywords: [
     'shanghai travel guide 2027',
